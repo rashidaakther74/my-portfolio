@@ -48,6 +48,24 @@ const projectsData: ProjectItem[] = [
         backendUrl: "https://github.com/rashidaakther74/assignment-6-load-shedding-backend"
     },
     {
+        id: "job-circular-platform",
+        title: "Job Circular & Recruitment Portal",
+        category: "Full-Stack",
+        status: "Updating",
+        image: "/assets/image4.png",
+        description:
+            "A full-stack job circular and application platform with structured job listings, taxonomy/filtering workflows, and frontend deployed live while backend updates are being finalized.",
+        architectureHighlights: [
+            "Full frontend experience completed and deployed live on Vercel",
+            "Structured schema and data workflows designed with Prisma",
+            "Backend endpoints under refinement for upcoming full integration"
+        ],
+        techStack: ["Next.js", "TypeScript", "Prisma", "Tailwind CSS"],
+        liveUrl: "https://job-circular-frontend.vercel.app/",
+        frontendUrl: "https://github.com/rashidaakther74/job-circular-frontend", 
+        backendUrl: "#"
+    },
+    {
         id: "rentnest-platform",
         title: "RentNest — Rental & Property Booking Platform",
         category: "Full-Stack",
