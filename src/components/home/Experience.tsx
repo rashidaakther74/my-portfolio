@@ -2,40 +2,56 @@
 
 const Experience = () => {
   return (
-    <section id="experience" className="py-20 bg-[#111827]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section
+      id="experience"
+      className="py-20 bg-[#070b14] text-slate-100 relative overflow-hidden"
+    >
+      <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Section Title */}
-        <h2 className="text-4xl text-orange-600 md:text-5xl font-bold text-center mb-20">
-          My <span className="text-orange-500">Experience</span>
+        <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-20">
+          My{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-emerald-400 to-cyan-300">
+            Experience
+          </span>
         </h2>
 
         {/* Timeline */}
-        <div className="relative border-l-2 border-orange-500 pl-12 space-y-16">
-          {/* Timeline Item 1 */}
+        <div className="relative border-l-2 border-teal-500/50 pl-12 space-y-16">
+          {/* Timeline Item 1: Masters IT */}
           <div className="relative">
             {/* Dot */}
-            <div className="absolute -left-7 top-1.5 w-6 h-6 bg-orange-500 rounded-full border-2 border-gray-900" />
+            <div className="absolute -left-[57px] top-1.5 w-5 h-5 bg-teal-400 rounded-full border-4 border-[#070b14] shadow-md shadow-teal-500/30" />
 
             {/* Content */}
-            <h3 className="text-2xl font-semibold text-orange-400 mb-1">
-              Frontend Developer
+            <h3 className="text-2xl font-semibold text-teal-300 mb-1">
+              Full-Stack Web Development Trainee — Mastrus IT
             </h3>
-            <p className="text-gray-400 mb-2">2023 - Present</p>
-            <p className="text-gray-300">
-              Building responsive and modern UI using React & Tailwind. Focused on performance, accessibility, and clean dark-themed design.
+            <p className="text-emerald-400/90 font-mono text-sm mb-3">
+              8th Semester Industrial Attachment (3 Months)
+            </p>
+            <p className="text-slate-300 leading-relaxed">
+              Completed a 3-month industrial attachment focused on full-stack web
+              development, building responsive interfaces and backend APIs with
+              TypeScript, React, Next.js, Node.js, Express, Prisma ORM, and
+              PostgreSQL/MongoDB. Practiced end-to-end feature implementation,
+              database modeling, and deployment workflows.
             </p>
           </div>
 
           {/* Timeline Item 2 */}
           <div className="relative">
-            <div className="absolute -left-7 top-1.5 w-6 h-6 bg-orange-500 rounded-full border-2 border-gray-900" />
+            <div className="absolute -left-[57px] top-1.5 w-5 h-5 bg-emerald-400 rounded-full border-4 border-[#070b14] shadow-md shadow-emerald-500/30" />
 
-            <h3 className="text-2xl font-semibold text-orange-400 mb-1">
-              UI Designer
+            <h3 className="text-2xl font-semibold text-teal-300 mb-1">
+              Full-Stack & UI Builder (Academic & Personal Projects)
             </h3>
-            <p className="text-gray-400 mb-2">2022 - 2023</p>
-            <p className="text-gray-300">
-              Designed clean user interfaces with strong focus on UX and modern dark-themed layouts for web and mobile apps.
+            <p className="text-emerald-400/90 font-mono text-sm mb-3">
+              Diploma Engineering Journey
+            </p>
+            <p className="text-slate-300 leading-relaxed">
+              Built practical full-stack web systems, REST APIs, and mobile/web
+              interfaces with attention to clean architecture, responsive layouts,
+              and usability.
             </p>
           </div>
         </div>

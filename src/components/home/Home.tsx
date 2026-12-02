@@ -28,8 +28,7 @@ import {
   SiPostgresql,
   SiMongodb,
   SiRedis,
-  SiDocker,
-  SiGit
+  SiDocker
 } from "react-icons/si";
 import { HiSparkles, HiOutlineCodeBracketSquare, HiOutlineCommandLine } from "react-icons/hi2";
 
@@ -79,7 +78,6 @@ const Home = () => {
   const [typedText, setTypedText] = useState("");
   const [seqIndex, setSeqIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);
-  const [catSpeech, setCatSpeech] = useState(false);
 
   // API Playground States
   const [apiLoading, setApiLoading] = useState(false);
@@ -147,46 +145,6 @@ const Home = () => {
 
   return (
     <main className="w-full min-h-screen bg-[#070b14] text-white pt-20 pb-20 overflow-x-hidden">
-
-      {/* CSS Injected Keyframes for Continuous Smooth Cat Animation */}
-      <style jsx global>{`
-        @keyframes catTailWag {
-          0%, 100% { transform: rotate(0deg); }
-          50% { transform: rotate(18deg); }
-        }
-        @keyframes catEarTwitch {
-          0%, 90%, 100% { transform: rotate(0deg); }
-          93% { transform: rotate(-8deg); }
-          96% { transform: rotate(6deg); }
-        }
-        @keyframes catBlink {
-          0%, 94%, 98%, 100% { transform: scaleY(1); }
-          96% { transform: scaleY(0.1); }
-        }
-        @keyframes catFloat {
-          0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-6px); }
-        }
-        .animate-cat-tail {
-          transform-origin: 80px 75px;
-          animation: catTailWag 2.4s ease-in-out infinite;
-        }
-        .animate-cat-ear-left {
-          transform-origin: 32px 35px;
-          animation: catEarTwitch 3.8s ease-in-out infinite;
-        }
-        .animate-cat-ear-right {
-          transform-origin: 68px 35px;
-          animation: catEarTwitch 4.2s ease-in-out infinite 0.4s;
-        }
-        .animate-cat-blink {
-          transform-origin: 50% 52%;
-          animation: catBlink 3.2s infinite;
-        }
-        .animate-cat-body {
-          animation: catFloat 3s ease-in-out infinite;
-        }
-      `}</style>
 
       {/* ================= HERO SECTION ================= */}
       <section className="relative w-full max-w-7xl mx-auto px-6 lg:px-12 flex flex-col justify-center min-h-[calc(100vh-5rem)]">
@@ -281,83 +239,11 @@ const Home = () => {
 
           </div>
 
-          {/* Right Column: Prominent, Big & Elevated Image + ANIMATED CUTE CAT (7 Cols) */}
+          {/* Right Column: Large & Elevated Image (7 Cols) */}
           <div className="lg:col-span-7 flex justify-center lg:justify-end items-center relative -translate-y-8 lg:-translate-y-16">
 
-            {/* Image + Cat Wrapper */}
+            {/* Image Wrapper */}
             <div className="relative w-full max-w-[580px] lg:max-w-[700px] flex flex-col items-center">
-
-              {/* === THE SUPER CUTE ANIMATED NORACHORA CAT === */}
-              <div
-                onClick={() => { setCatSpeech(true); setTimeout(() => setCatSpeech(false), 2400); }}
-                className="absolute -top-10 sm:-top-8 right-6 sm:right-16 z-50 cursor-pointer select-none group/cat"
-                title="Click me! Meow~"
-              >
-                {/* Speech Bubble */}
-                <div className={`absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap bg-teal-400 text-zinc-950 font-mono text-[10px] font-bold px-2.5 py-1 rounded-md shadow-xl transition-all duration-300 ${catSpeech ? "opacity-100 -translate-y-1 scale-100" : "opacity-0 scale-75 pointer-events-none"}`}>
-                  Meow! Let's code together! 🐾
-                </div>
-
-                {/* Animated Cat Figure (Ears twitch, eyes blink, tail wags) */}
-                <div className="w-20 h-20 sm:w-24 sm:h-24 relative animate-cat-body drop-shadow-[0_8px_18px_rgba(20,184,166,0.6)]">
-                  <svg viewBox="0 0 100 100" className="w-full h-full overflow-visible">
-
-                    {/* Wagging Animated Tail */}
-                    <path
-                      d="M72 70 C88 68, 98 48, 88 38 C80 30, 72 44, 76 56"
-                      stroke="#14b8a6"
-                      strokeWidth="5"
-                      strokeLinecap="round"
-                      fill="none"
-                      className="animate-cat-tail"
-                    />
-
-                    {/* Cat Back Paws / Body */}
-                    <ellipse cx="50" cy="68" rx="26" ry="18" fill="#090d16" stroke="#14b8a6" strokeWidth="2.5" />
-
-                    {/* Twitching Left Ear */}
-                    <g className="animate-cat-ear-left">
-                      <polygon points="26,38 14,14 42,24" fill="#090d16" stroke="#14b8a6" strokeWidth="2.5" />
-                      <polygon points="27,34 18,18 38,25" fill="#f472b6" />
-                    </g>
-
-                    {/* Twitching Right Ear */}
-                    <g className="animate-cat-ear-right">
-                      <polygon points="74,38 86,14 58,24" fill="#090d16" stroke="#14b8a6" strokeWidth="2.5" />
-                      <polygon points="73,34 82,18 62,25" fill="#f472b6" />
-                    </g>
-
-                    {/* Cat Head */}
-                    <circle cx="50" cy="46" r="25" fill="#0d1527" stroke="#14b8a6" strokeWidth="2.5" />
-
-                    {/* Cute Big Blinking Eyes */}
-                    <g className="animate-cat-blink">
-                      <ellipse cx="39" cy="44" rx="4.5" ry="5.5" fill="#2dd4bf" />
-                      <circle cx="37.5" cy="42" r="1.5" fill="#ffffff" />
-                      <ellipse cx="61" cy="44" rx="4.5" ry="5.5" fill="#2dd4bf" />
-                      <circle cx="59.5" cy="42" r="1.5" fill="#ffffff" />
-                    </g>
-
-                    {/* Cute Pink Blush Cheeks */}
-                    <circle cx="32" cy="52" r="3.5" fill="#fb7185" opacity="0.6" />
-                    <circle cx="68" cy="52" r="3.5" fill="#fb7185" opacity="0.6" />
-
-                    {/* Cute Tiny Nose & W-mouth */}
-                    <polygon points="50,50 47,47 53,47" fill="#fb7185" />
-                    <path d="M46 52 Q50 55 54 52" stroke="#e2e8f0" strokeWidth="1.5" fill="none" strokeLinecap="round" />
-
-                    {/* Whiskers */}
-                    <line x1="16" y1="46" x2="30" y2="48" stroke="#94a3b8" strokeWidth="1.5" strokeLinecap="round" />
-                    <line x1="15" y1="52" x2="30" y2="52" stroke="#94a3b8" strokeWidth="1.5" strokeLinecap="round" />
-                    <line x1="84" y1="46" x2="70" y2="48" stroke="#94a3b8" strokeWidth="1.5" strokeLinecap="round" />
-                    <line x1="85" y1="52" x2="70" y2="52" stroke="#94a3b8" strokeWidth="1.5" strokeLinecap="round" />
-
-                    {/* Front Paws Rested Forward */}
-                    <ellipse cx="42" cy="68" rx="4.5" ry="3.5" fill="#14b8a6" />
-                    <ellipse cx="58" cy="68" rx="4.5" ry="3.5" fill="#14b8a6" />
-                  </svg>
-                </div>
-              </div>
 
               {/* Glowing Aura Behind Person */}
               <div className="absolute inset-0 m-auto w-[460px] h-[460px] bg-gradient-to-tr from-teal-500/25 via-emerald-500/15 to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -444,7 +330,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ================= NEW: INTERACTIVE CANDIDATE API PLAYGROUND ================= */}
+      {/* ================= INTERACTIVE CANDIDATE API PLAYGROUND ================= */}
       <section className="relative mt-16 pt-16 border-t border-zinc-900/80">
         <div className="max-w-4xl mx-auto px-6">
 

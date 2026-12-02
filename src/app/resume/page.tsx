@@ -89,7 +89,6 @@ export default function ResumePage() {
                     </Link>
 
                     <div className="flex items-center gap-2">
-                        {/* ১. শুধুই মোবাইলে দেখাবে (ল্যাপটপ বা বড় স্ক্রিনে হিডেন থাকবে) */}
                         <a
                             href="/resume.pdf"
                             download="Rashida_Akther_Resume.pdf"
@@ -99,7 +98,7 @@ export default function ResumePage() {
                             <span>Download PDF</span>
                         </a>
 
-                        {/* ২. শুধুই ল্যাপটপ/ডেস্কটপে দেখাবে (মোবাইলে হিডেন থাকবে) */}
+                        
                         <button
                             onClick={handlePrint}
                             className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-zinc-950 font-bold text-xs tracking-wider uppercase transition-all shadow-md shadow-teal-500/20 active:scale-95"
@@ -188,7 +187,7 @@ export default function ResumePage() {
                                     <FaLayerGroup className="text-teal-400 print:text-teal-700 text-xs" /> Frontend Systems
                                 </span>
                                 <p className="text-xs sm:text-[12.5px] text-zinc-300 print:text-zinc-700 leading-relaxed font-mono">
-                                    Next.js 14/15 (App Router), React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Redux Toolkit
+                                    Next.js 14/15 (App Router), React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3
                                 </p>
                             </div>
 
@@ -197,7 +196,7 @@ export default function ResumePage() {
                                     <FaServer className="text-teal-400 print:text-teal-700 text-xs" /> Backend & System Design
                                 </span>
                                 <p className="text-xs sm:text-[12.5px] text-zinc-300 print:text-zinc-700 leading-relaxed font-mono">
-                                    Node.js, Express.js, RESTful APIs, JWT Authentication, Microservices, Middleware & MVC Architecture
+                                    Node.js, Express.js, RESTful APIs, JWT Authentication,Middleware & MVC Architecture
                                 </p>
                             </div>
 
@@ -215,7 +214,7 @@ export default function ResumePage() {
                                     <FaTools className="text-teal-400 print:text-teal-700 text-xs" /> DevOps & Engineering Tools
                                 </span>
                                 <p className="text-xs sm:text-[12.5px] text-zinc-300 print:text-zinc-700 leading-relaxed font-mono">
-                                    Docker (Containerization), Git & GitHub, Postman, Vercel, Linux CLI, Clean Code Practices
+                                    Docker (Containerization), Git & GitHub, Postman, Vercel,Clean Code Practices
                                 </p>
                             </div>
                         </div>
@@ -282,7 +281,7 @@ export default function ResumePage() {
                                 </p>
                             </div>
                             <span className="text-xs sm:text-[13px] font-mono text-teal-400 print:text-teal-800 font-bold">
-                                Session 2022 – 2026
+                                Session 2022 – 2023
                             </span>
                         </div>
                     </div>
