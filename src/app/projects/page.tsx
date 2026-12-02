@@ -19,7 +19,7 @@ interface ProjectItem {
     title: string;
     category: "Full-Stack" | "Backend / API" | "Frontend Architecture";
     status: "Completed" | "Pipeline" | "Updating";
-    image: string;
+    image?: string;
     description: string;
     architectureHighlights: string[];
     techStack: string[];
@@ -62,7 +62,7 @@ const projectsData: ProjectItem[] = [
         ],
         techStack: ["Next.js", "TypeScript", "Prisma", "Tailwind CSS"],
         liveUrl: "https://job-circular-frontend.vercel.app/",
-        frontendUrl: "https://github.com/rashidaakther74/job-circular-frontend", 
+        frontendUrl: "https://github.com/rashidaakther74/job-circular-frontend",
         backendUrl: "#"
     },
     {
@@ -105,7 +105,6 @@ const projectsData: ProjectItem[] = [
         title: "Smart Healthcare Management System",
         category: "Full-Stack",
         status: "Updating",
-        image: "/assets/healthcare.png",
         description:
             "An actively developed full-stack healthcare platform engineered with bKash payment integration, OTP verification, Redis caching, and PostgreSQL data persistence.",
         architectureHighlights: [
@@ -117,7 +116,7 @@ const projectsData: ProjectItem[] = [
         liveUrl: "#",
         frontendUrl: "#",
         backendUrl: "#"
-    },
+    }
 ];
 
 const categories = ["All", "Full-Stack", "Backend / API", "Frontend Architecture"] as const;
@@ -207,13 +206,15 @@ export default function ProjectsPage() {
                                         className="absolute inset-0 bg-[size:24px_24px]
                     bg-[linear-gradient(to_right,#1f293718_1px,transparent_1px),linear-gradient(to_bottom,#1f293718_1px,transparent_1px)]"
                                     />
-                                    <Image
-                                        src={project.image}
-                                        alt={project.title}
-                                        fill
-                                        sizes="(max-width: 1024px) 100vw, 50vw"
-                                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500 ease-out"
-                                    />
+                                    {project.image && (
+                                        <Image
+                                            src={project.image}
+                                            alt={project.title}
+                                            fill
+                                            sizes="(max-width: 1024px) 100vw, 50vw"
+                                            className="object-cover object-top group-hover:scale-105 transition-transform duration-500 ease-out"
+                                        />
+                                    )}
                                     <div
                                         className="absolute inset-0 pointer-events-none
                     bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-slate-950/40"
