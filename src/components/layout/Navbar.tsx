@@ -160,7 +160,7 @@ const Navbar = () => {
                 <div className="relative w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-500 p-[1px] shadow-lg shadow-emerald-500/20 group-hover:shadow-emerald-500/40 transition-all duration-300">
                   <div className="relative w-full h-full rounded-[11px] bg-slate-950 overflow-hidden flex items-center justify-center">
                     <Image
-                      src="/assets/rashi.png"
+                      src="/assets/pic.png"
                       alt="Rashida Logo"
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
