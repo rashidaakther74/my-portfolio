@@ -17,43 +17,43 @@ const services = [
   {
     icon: FiLayers,
     title: "Full-Stack Web Applications",
-    desc: "End-to-end development of dynamic, production-ready web platforms using Next.js 15, React, and TypeScript with ultra-fast SSR/SSG rendering.",
+    desc: "End-to-end development of dynamic, responsive web applications using Next.js 15, React, and TypeScript with SSR/SSG rendering.",
     deliverables: ["Type-safe Architecture", "Fluid Responsive UI", "SEO & Core Web Vitals"],
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
   },
   {
     icon: FiServer,
     title: "REST APIs & Backend Architecture",
-    desc: "Designing secure, resilient backend microservices and RESTful API endpoints using Node.js and Express with robust request validation and error boundaries.",
-    deliverables: ["Modular MVC Architecture", "Rate Limiting & CORS", "High Concurrent Handling"],
+    desc: "Designing secure backend services and RESTful API endpoints using Node.js and Express with request validation and error handling.",
+    deliverables: ["Modular MVC Architecture", "Rate Limiting & CORS", "Centralized Error Handling"],
     tags: ["Node.js", "Express.js", "REST APIs", "Zod"],
   },
   {
     icon: FiDatabase,
     title: "Database Modeling & Caching",
-    desc: "Structuring relational and non-relational database schemas, indexing for high performance, and implementing Redis in-memory cache layers.",
+    desc: "Structuring relational and non-relational database schemas, adding indexes for better performance, and implementing Redis caching.",
     deliverables: ["Normalized Schema Design", "Query Optimization", "In-Memory Data Caching"],
     tags: ["PostgreSQL", "MongoDB", "Prisma ORM", "Redis"],
   },
   {
     icon: FiLock,
     title: "Authentication & Security",
-    desc: "Engineering enterprise-grade auth systems with encrypted JWT tokens, session cookies, and Role-Based Access Control (RBAC) to keep endpoints safe.",
-    deliverables: ["JWT & Refresh Token Flow", "RBAC Permissions", "Data Hashing (Bcrypt)"],
+    desc: "Building secure authentication systems with signed JWT tokens, session cookies, and Role-Based Access Control (RBAC) to protect endpoints.",
+    deliverables: ["JWT & Refresh Token Flow", "RBAC Permissions", "Password Hashing (Bcrypt)"],
     tags: ["Auth Systems", "JWT", "NextAuth", "Security"],
   },
   {
     icon: FiCloud,
     title: "Containerization & Cloud Deployment",
-    desc: "Containerizing services with Docker for frictionless cross-environment consistency and deploying production applications with zero-downtime CI/CD workflows.",
-    deliverables: ["Dockerized Microservices", "Automated Cloud Builds", "Server Health Monitoring"],
+    desc: "Containerizing applications with Docker for consistency across environments and deploying them with automated CI/CD workflows.",
+    deliverables: ["Dockerized Applications", "Automated Cloud Builds", "Environment Configuration"],
     tags: ["Docker", "Vercel", "Git/GitHub", "Linux"],
   },
   {
     icon: FiCpu,
     title: "API Integration & Performance Tuning",
-    desc: "Integrating 3rd-party services (payment gateways like Stripe, email providers, and webhooks) while eliminating database and UI latency bottlenecks.",
-    deliverables: ["Stripe / Payment Gateways", "Database Load Reduction", "Fast 60fps Client Speed"],
+    desc: "Integrating 3rd-party services (payment gateways like Stripe, email providers, and webhooks) while improving database and UI performance.",
+    deliverables: ["Stripe / Payment Gateways", "Webhook Integration", "Smooth Client-Side Performance"],
     tags: ["Stripe", "Webhooks", "Performance", "Optimization"],
   },
 ];
@@ -78,7 +78,7 @@ export default function ServicesPage() {
             Services & <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 via-emerald-300 to-cyan-300">Technical Solutions</span>
           </h1>
           <p className="text-xs sm:text-sm text-zinc-400 max-w-xl mx-auto leading-relaxed">
-            Delivering production-grade software solutions with clean architecture, robust backends, and responsive, high-performing user interfaces.
+            Building web applications with clean architecture, secure backends, and responsive user interfaces.
           </p>
         </div>
 

@@ -251,11 +251,11 @@ const Home = () => {
               {/* Large & Elevated Cutout Picture */}
               <div className="relative z-10 w-full flex justify-center items-center">
                 <Image
-                  src="/assets/rashi.png"
+                  src="/assets/pic.png"
                   alt="Rashida Akther - Full Stack Engineer"
                   width={720}
                   height={880}
-                  className="w-full h-auto max-h-[640px] lg:max-h-[720px] object-contain drop-shadow-[0_20px_50px_rgba(20,184,166,0.25)] transition duration-500 hover:scale-[1.02]"
+                  className="w-full h-auto max-h-[640px] lg:max-h-[min(720px,calc(100vh-7rem))] object-contain drop-shadow-[0_20px_50px_rgba(20,184,166,0.25)] lg:translate-y-8 transition duration-500 hover:scale-[1.02]"
                   priority
                 />
               </div>

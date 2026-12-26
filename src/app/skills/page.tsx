@@ -15,8 +15,7 @@ import {
   SiDocker,
   SiGit,
   SiPostman,
-  SiVercel,
-  SiLinux
+  SiVercel
 } from "react-icons/si";
 import {
   HiCommandLine,
@@ -89,8 +88,8 @@ const skillCategories: SkillCategory[] = [
       { name: "Docker", level: "Working", role: "Containerization, Multi-service", icon: SiDocker },
       { name: "Git & GitHub", level: "Advanced", role: "Version Control, Branching, PRs", icon: SiGit },
       { name: "Postman", level: "Proficient", role: "API Testing & Automation", icon: SiPostman },
-      { name: "Vercel & CI/CD", level: "Proficient", role: "Zero-Downtime Cloud Deploys", icon: SiVercel },
-      { name: "Linux CLI", level: "Working", role: "Shell Scripting & Server Config", icon: SiLinux },
+      { name: "Vercel & CI/CD", level: "Proficient", role: "Automated Git Deployments", icon: SiVercel },
+      { name: "VPS Deployment", level: "Working", role: "Server Setup & App Hosting", icon: HiOutlineServerStack },
     ],
   },
 ];
