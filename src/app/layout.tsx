@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rashida Akther" }],
   openGraph: {
     title: "Rashida Akther | Full-Stack Software Engineer",
-    description: "Passionate Frontend Developer creating modern and responsive web experiences.",
+    description: "Passionate Full Stack Developer creating modern and responsive web experiences.",
     type: "website",
   },
 };
